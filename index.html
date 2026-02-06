@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Crochet Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header>
+    <h1>🧶 Crochet Store</h1>
+    <nav>
+      <a href="explore.html">Explore</a>
+
+      <span id="cartBtn" onclick="toggleCart()">
+        🛒 Cart (<span id="cartCount">0</span>)
+      </span>
+
+      <button class="icon-btn" onclick="toggleDark()">🌙</button>
+    </nav>
+  </header>
+
+  <!-- PRODUCTS -->
+  <section id="products" class="products"></section>
+
+  <!-- IMAGE MODAL -->
+  <div id="imgModal" class="modal">
+    <span class="close" onclick="closeModal()">×</span>
+    <img id="modalImg" />
+  </div>
+
+  <!-- MINI CART -->
+  <div id="miniCart" class="mini-cart">
+    <h3>Your Cart</h3>
+    <div id="cartItems"></div>
+    <p class="total">Total: ₹<span id="cartTotal">0</span></p>
+    <button class="checkout-btn" onclick="checkout()">Checkout</button>
+  </div>
+
+  <script src="products.js"></script>
+</body>
+</html>
